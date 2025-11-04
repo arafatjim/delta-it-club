@@ -10,7 +10,7 @@ import {
 import Root from './components/Root/Root.jsx'
 import ErrorPage from './components/ErrorPage/ErrorPage.jsx'
 import Home from './components/Home/Home.jsx';
-
+import Signup from './components/SignUp/signup.jsx';
 import { HelmetProvider } from 'react-helmet-async';
 import About from './components/About/About.jsx';
 import Events from './components/Events/Events.jsx';
@@ -64,10 +64,10 @@ const router = createBrowserRouter([
         path: "/registration",
         element:<RegistrationFrom></RegistrationFrom>
       },
-      // {
-      //   path: "/executives",
-      //   element: <Whyjoin></Whyjoin>
-      // }
+      {
+        path:"/signup",
+        element:<signup></signup>
+      }
     ],
   }
 ]);

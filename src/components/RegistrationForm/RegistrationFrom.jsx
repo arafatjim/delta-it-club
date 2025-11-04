@@ -9,7 +9,7 @@ export class RegistrationFrom extends Component {
 							</Helmet>
 	<h2 className="mb-3 text-3xl font-semibold text-center">Login to your account</h2>
 	<p className="text-sm text-center text-red-600 dark:text-gray-600">Dont have account?
-		<a href="#" rel="noopener noreferrer" className="focus:underline hover:underline text-blue-600">Sign up here</a>
+		<a href="../SignUp/signup.jsx" rel="noopener noreferrer" className="focus:underline hover:underline text-blue-600">Sign up here</a>
 	</p>
 	<div className="my-6 space-y-4">
 		<button aria-label="Login with Google" type="button" className="flex items-center justify-center w-full p-4 space-x-4 border rounded-md focus:ring-2 focus:ring-offset-1 dark:border-gray-600 focus:dark:ring-violet-600">
@@ -39,18 +39,61 @@ export class RegistrationFrom extends Component {
 	<form noValidate="" action="" className="space-y-8">
 		<div className="space-y-4">
 			<div className="space-y-2">
+				<label htmlFor="email" className="block text-sm">Your Name</label>
+				<input type="text" name="email" id="email" placeholder="Enter your name" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" />
+			</div>
+			<div className="space-y-2">
+				<label htmlFor="email" className="block text-sm">Roll Number</label>
+				<input type="number" name="email" id="email" placeholder="Enter your roll number" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" />
+			</div>
+		<div className="space-y-2">
+				<label htmlFor="email" className="block text-sm">Semester</label>
+				<select name="department" id="department" className="w-full px-3 py-2 border rounded-md  dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600">
+					<div className='text-[#000]'>
+						<option value="" disabled selected>Select your semester</option>
+					<option value="cse">1st Semester</option>
+					<option value="cse">2nd Semester</option>
+					<option value="cse">3st Semester</option>
+					<option value="cse">4th Semester</option>
+					<option value="cse">5th Semester</option>
+					<option value="cse">6th Semester</option>
+					<option value="cse">7th Semester</option>
+					<option value="cse">8th Semester</option>
+					
+					
+					</div>
+				</select>
+			</div>
+			<div className="space-y-2">
+				<label htmlFor="email" className="block text-sm">Department</label>
+				<select name="department" id="department" className="w-full px-3 py-2 border rounded-md  dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600">
+					<div className='text-[#000]'>
+						<option value="" disabled selected>Select your department</option>
+					<option value="cse">CSE</option>
+					<option value="bba">BBA</option>
+					<option value="mba">MBA</option>
+					</div>
+				</select>
+			</div>
+			<div className="space-y-2">
 				<label htmlFor="email" className="block text-sm">Email address</label>
 				<input type="email" name="email" id="email" placeholder="Enter your email" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" />
 			</div>
+			
 			<div className="space-y-2">
-				<div className="flex justify-between">
-					<label htmlFor="password" className="text-sm">Password</label>
-					<a rel="noopener noreferrer" href="#" className="text-xs hover:underline dark:text-gray-600">Forgot password?</a>
-				</div>
-				<input type="password" name="password" id="password" placeholder="*****" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" />
+			<div className="space-y-2">
+				<label htmlFor="email" className="block text-sm">Set Password</label>
+				<input type="password" name="email" id="email" placeholder="Enter your password" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" />
+			</div>
+			<div className="space-y-2">
+				<label htmlFor="email" className="block text-sm">Confirm Password</label>
+				<input type="password" name="email" id="email" placeholder="Re-enter password" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" />
+			</div>
+				{/* <input type="password" name="password" id="password" placeholder="*****" className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" /> */}
+				<textarea className="w-full px-3 py-2 border rounded-md dark:border-gray-300 dark:bg-gray-50 dark:text-gray-800 focus:dark:border-violet-600" name="" id="" placeholder='Why are you joining Delta CSE club?'></textarea>
 			</div>
 		</div>
-		<button type="button" className="btn mx-auto w-full text-center px-8 py-3 font-semibold rounded-md dark:bg-violet-600 dark:text-gray-50"><a href="#">Sign in</a></button>
+		<button type="button" className="btn mx-auto w-full text-center px-8 py-3 font-semibold rounded-md bg-blue-600 text-white text-lg dark:bg-violet-600 dark:text-gray-50"><a href="#">Sign in</a></button>
 	</form>
 </div>
     )
